@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Portfolio Website</title>
+</head>
+<body>
+    <header>
+        <a href="#" class="logo">Agustin Ramos</a>
+
+        <nav>
+        <a href="#home" class="active">Inicio</a>
+        <a href="#skills">Habilidades</a>
+        <a href="#projects">Proyectos</a>
+        <a href="#contact">Contacto</a>
+    </nav>
+    </header>
+    <section class="home" id="home">
+        <div class="home-img">
+            <img src="descarga.png">
+        </div>
+        <div class="home-content">
+            <h1>Hola, soy <span>Agustin</span></h1>
+            <h3 style="font-size: 3.5rem; margin-bottom: 2rem; font-weight: 700;">
+    Desarrollador <span style="color: #b74b4b;">.NET & React</span>
+</h3>
+            <p>Egresado de Técnico en análisis de sistema, cursando actualmente 4° de la ingeniería en sistemas. Busco iniciar mi carrera profesional en el área de desarrollo
+            de software. Cuento con conocimientos prácticos en C#, ASP.NET y SQL Server, adquiridos en proyectos académicos y
+            personales. Estoy motivado por aplicar estas habilidades en un entorno empresarial, aprender nuevas tecnologías y crecer
+            profesionalmente</p>
+            <div class="social-icons">
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+            <a href="#" class="btn">Hire me</a>
+        </div>
+    </section>
+    <section class="skills" id="skills">
+        <h2 class="heading">Mis <span>Habilidades</span></h2>
+
+        <div class="skills-container">
+            <div class="skill-box">
+                <i class="fa-solid fa-code"></i>
+                <h3>Backend</h3>
+                <p>Desarrollo de APIs robustas utilizando C# y el framework .NET Core. Aplicación de patrones de diseño y arquitectura limpia.</p>
+            </div>
+
+            <div class="skill-box">
+                <i class="fa-brands fa-react"></i>
+                <h3>Frontend</h3>
+                <p>Creación de interfaces dinámicas y consumo de APIs utilizando React, junto con HTML5, CSS3 y JavaScript moderno.</p>
+            </div>
+
+            <div class="skill-box">
+                <i class="fa-brands fa-docker"></i>
+                <h3>DevOps & SO</h3>
+                <p>Manejo de entornos Linux, despliegue con contenedores Docker.
+
+                </p>
+            </div>
+        </div>
+
+        <h3 class="sub-heading">Herramientas & Tecnologías</h3>
+
+        <div class="tech-grid">
+            <div class="tech-item"><i class="fa-brands fa-html5"></i> HTML5</div>
+            <div class="tech-item"><i class="fa-brands fa-css3-alt"></i> CSS3</div>
+            <div class="tech-item"><i class="fa-brands fa-react"></i> React</div>
+            <div class="tech-item"><i class="fa-solid fa-hashtag"></i> C#</div> 
+            <div class="tech-item"><i class="fa-brands fa-microsoft"></i> .NET</div>
+            <div class="tech-item"><i class="fa-brands fa-python"></i> Python</div>
+            <div class="tech-item"><i class="fa-solid fa-database"></i> SQL Server</div>
+            <div class="tech-item"><i class="fa-brands fa-linux"></i> Linux Mint</div>
+            <div class="tech-item"><i class="fa-brands fa-docker"></i> Docker</div>
+            <div class="tech-item"><i class="fa-solid fa-satellite-dish"></i> Postman</div>
+        </div>
+    </section>
+
+    <section class="projects" id="projects">
+        <h2 class="heading">Mis <span>Proyectos</span></h2>
+
+        <div class="projects-container">
+            <div class="project-box">
+                <div class="project-img">
+                    <img src="Placeholder.webp" alt="Vista previa App Torneos">
+                </div>
+                <div class="project-content">
+                    <h3>App de Gestión de Torneos</h3>
+                    <p>Plataforma para administrar competiciones, organizar llaves y registrar resultados en tiempo real.</p>
+                    <div class="tech-tags">
+                        <span>.NET</span>
+                        <span>React</span>
+                    </div>
+                    <a href="https://github.com/AgussTmt/TU-REPO-ACA" target="_blank" class="btn"><i class="fa-brands fa-github"></i> Ver Código</a>
+                </div>
+            </div>
+
+            <div class="project-box">
+                <div class="project-img">
+                    <img src="Placeholder.webp" alt="Vista previa Base Template">
+                </div>
+                <div class="project-content">
+                    <h3>Base Template Web</h3>
+                    <p>Proyecto base escalable con sistema de autenticación, registro y panel de administración por roles.</p>
+                    <div class="tech-tags">
+                        <span>React</span>
+                        <span>Docker</span>
+                    </div>
+                    <a href="https://github.com/AgussTmt/TU-REPO-ACA" target="_blank" class="btn"><i class="fa-brands fa-github"></i> Ver Código</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact" style="background-color: #161616; text-align: center;">
+        <h2 class="heading">Contacta <span>Conmigo</span></h2>
+        <p style="font-size: 1.6rem; margin-bottom: 3rem;">¿Te interesa mi perfil? Escribime un correo o contactame por LinkedIn.</p>
+        <a href="mailto:Agusram7890@gmail.com" class="btn"><i class="fa-solid fa-envelope"></i> Enviar Correo</a>
+    </section>
+</body>
+</html>
